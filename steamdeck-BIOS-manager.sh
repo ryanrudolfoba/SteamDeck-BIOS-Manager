@@ -386,111 +386,115 @@ then
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0110_DeckHD
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://www.deckhd.com/downloads/F7A0110_DeckHD.fd
+			https://web.archive.org/web/20250731205410/https://www.deckhd.com/downloads/F7A0110_DeckHD.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0113_DeckHD
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://www.deckhd.com/downloads/F7A0113_DeckHD.fd
+			https://web.archive.org/web/20250731205410/https://www.deckhd.com/downloads/F7A0113_DeckHD.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0115_DeckHD
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://www.deckhd.com/downloads/F7A0115_DeckHD.fd
+			https://web.archive.org/web/20250731205410/https://www.deckhd.com/downloads/F7A0115_DeckHD.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0116_DeckHD
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://www.deckhd.com/downloads/F7A0116_DeckHD.fd
+			https://web.archive.org/web/20250731205410/https://www.deckhd.com/downloads/F7A0116_DeckHD.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0118_DeckHD
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://www.deckhd.com/downloads/F7A0118_DeckHD.fd
+			https://web.archive.org/web/20250731205410/https://www.deckhd.com/downloads/F7A0118_DeckHD.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0119_DeckHD
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://www.deckhd.com/downloads/F7A0119_DeckHD.fd
+			https://web.archive.org/web/20250731205410/https://www.deckhd.com/downloads/F7A0119_DeckHD.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0120_DeckHD
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://www.deckhd.com/downloads/F7A0120_DeckHD.fd
+			https://web.archive.org/web/20250731205410/https://www.deckhd.com/downloads/F7A0120_DeckHD.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0121_DeckHD
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://www.deckhd.com/downloads/F7A0121_DeckHD.fd
+			https://web.archive.org/web/20250731205410/https://www.deckhd.com/downloads/F7A0121_DeckHD.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0131_DeckHD
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://www.deckhd.com/downloads/F7A0131_DeckHD.fd
-
+			https://web.archive.org/web/20250731205410/https://www.deckhd.com/downloads/F7A0131_DeckHD.fd
+		
+		echo downloading Steam Deck LCD - BIOS F7A0133_DeckHD
+		curl -s -O --output-dir $(pwd)/BIOS/ -L \
+			https://boucydesigns.com/downloads/F7A0133_sign_deckhd.fd
+			
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0110_DeckHD_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0110_DeckHD_32GB.fd
+			 https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0110_DeckHD_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0113_DeckHD_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0113_DeckHD_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0113_DeckHD_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0115_DeckHD_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0115_DeckHD_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0115_DeckHD_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0116_DeckHD_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0116_DeckHD_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0116_DeckHD_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0118_DeckHD_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0118_DeckHD_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0118_DeckHD_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0119_DeckHD_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0119_DeckHD_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0119_DeckHD_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0120_DeckHD_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0120_DeckHD_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0120_DeckHD_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0121_DeckHD_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0121_DeckHD_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0121_DeckHD_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0131_DeckHD_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0131_DeckHD_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0131_DeckHD_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0110_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0110_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0110_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0113_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0113_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0113_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0115_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0115_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0115_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0116_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0116_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0116_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0118_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0118_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0118_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0119_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0119_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0119_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0120_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0120_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0120_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0121_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0121_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0121_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS F7A0131_32GB
 		curl -s -O --output-dir $(pwd)/BIOS/ -L \
-			https://balika011.hu/deck_32gb/F7A0131_32GB.fd
+			https://web.archive.org/web/20260827013934/https://balika011.hu/deck_32gb/F7A0131_32GB.fd
 
 		echo downloading Steam Deck LCD - Jupiter BIOS from ShadeTechnik / DeckSight
   		curl -s https://api.github.com/repos/ShadeTechnik/DeckSight-Public/releases/latest | \
